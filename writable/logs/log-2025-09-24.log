@@ -504,3 +504,78 @@ in APPPATH\Views\info_tampil.php on line 27.
 10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
 11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
 12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\msi-codeigniter\\public\\index.php')
+CRITICAL - 2025-09-24 11:05:40 --> ErrorException: Undefined variable $product
+[Method: GET, Route: crud/edit/1]
+in APPPATH\Views\info_edit.php on line 14.
+ 1 APPPATH\Views\info_edit.php(14): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $product', 'C:\\xampp\\htdocs\\MSI\\msi-codeigniter\\app\\Views\\info_edit.php', 14)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\MSI\\msi-codeigniter\\app\\Views\\info_edit.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('info_edit', [], true)
+ 5 APPPATH\Controllers\Crud.php(44): view('info_edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->edit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\MSI\\msi-codeigniter\\public\\index.php')
+CRITICAL - 2025-09-24 11:05:59 --> ErrorException: Undefined variable $product
+[Method: GET, Route: crud/edit/1]
+in APPPATH\Views\info_edit.php on line 14.
+ 1 APPPATH\Views\info_edit.php(14): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $product', 'C:\\xampp\\htdocs\\MSI\\msi-codeigniter\\app\\Views\\info_edit.php', 14)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\MSI\\msi-codeigniter\\app\\Views\\info_edit.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('info_edit', [], true)
+ 5 APPPATH\Controllers\Crud.php(44): view('info_edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->edit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\MSI\\msi-codeigniter\\public\\index.php')
+CRITICAL - 2025-09-24 11:06:23 --> ErrorException: Undefined variable $product
+[Method: GET, Route: crud/edit/1]
+in APPPATH\Views\info_edit.php on line 14.
+ 1 APPPATH\Views\info_edit.php(14): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $product', 'C:\\xampp\\htdocs\\MSI\\msi-codeigniter\\app\\Views\\info_edit.php', 14)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\MSI\\msi-codeigniter\\app\\Views\\info_edit.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('info_edit', [], true)
+ 5 APPPATH\Controllers\Crud.php(44): view('info_edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->edit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\MSI\\msi-codeigniter\\public\\index.php')
+CRITICAL - 2025-09-24 11:11:58 --> ErrorException: Attempt to read property "id" on array
+[Method: GET, Route: crud/edit/1]
+in APPPATH\Views\info_edit.php on line 14.
+ 1 APPPATH\Views\info_edit.php(14): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "id" on array', 'C:\\xampp\\htdocs\\MSI\\msi-codeigniter\\app\\Views\\info_edit.php', 14)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\MSI\\msi-codeigniter\\app\\Views\\info_edit.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('info_edit', [], true)
+ 5 APPPATH\Controllers\Crud.php(44): view('info_edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->edit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\MSI\\msi-codeigniter\\public\\index.php')
+CRITICAL - 2025-09-24 11:12:00 --> ErrorException: Attempt to read property "id" on array
+[Method: GET, Route: crud/edit/1]
+in APPPATH\Views\info_edit.php on line 14.
+ 1 APPPATH\Views\info_edit.php(14): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "id" on array', 'C:\\xampp\\htdocs\\MSI\\msi-codeigniter\\app\\Views\\info_edit.php', 14)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\MSI\\msi-codeigniter\\app\\Views\\info_edit.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('info_edit', [], true)
+ 5 APPPATH\Controllers\Crud.php(44): view('info_edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->edit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\MSI\\msi-codeigniter\\public\\index.php')

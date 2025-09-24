@@ -38,9 +38,9 @@ class Crud extends BaseController
         return redirect()->to(base_url('crud'));
     }
 
-        public function edit($id = null)
+    public function edit($id = null)
     {
-        $data['products'] = [$this->infoData->find($id)]; // Ubah ke array
+        $data['product'] = $this->infoData->find($id);
         return view('info_edit', $data);
     }
 

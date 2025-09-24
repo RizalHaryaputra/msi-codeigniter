@@ -3,38 +3,31 @@
 
 <head>
     <title>Sistem Informasi dengan CodeIgniter</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 
 <body>
-    <center>
-        <h1>Sistem Informasi dengan CodeIgniter</h1>
+    <div class="container mt-4">
+        <h1 class="mb-4">Sistem Informasi dengan CodeIgniter</h1>
         <h3>Edit Data</h3>
-    </center>
-    <?php foreach ($products as $product) { ?>
-        <form action="<?php echo base_url() . 'crud/update'; ?>" method="post">
-            <table style="margin:20px auto;">
-                <tr>
-                    <td>produk</td>
-                    <td>
-                        <input type="hidden" name="id" value="<?php echo $product->id ?>">
-                        <input type="text" name="produk" value="<?php echo $product->produk ?>">
-                    </td>
-                </tr>
-                <tr>
-                    <td>harga</td>
-                    <td><input type="text" name="harga" value="<?php echo $product->harga ?>"></td>
-                </tr>
-                <tr>
-                    <td>jumlah</td>
-                    <td><input type="text" name="jumlah" value="<?php echo $product->jumlah ?>"></td>
-                </tr>
-                <tr>
-                    <td></td>
-                    <td><input type="submit" value="Simpan"></td>
-                </tr>
-            </table>
+        <form action="<?= base_url('crud/update') ?>" method="post">
+            <input type="hidden" name="id" value="<?= $product->id ?>">
+            <div class="mb-3">
+                <label for="produk" class="form-label">Produk</label>
+                <input type="text" class="form-control" id="produk" name="produk" value="<?= $product->produk ?>">
+            </div>
+            <div class="mb-3">
+                <label for="harga" class="form-label">Harga</label>
+                <input type="text" class="form-control" id="harga" name="harga" value="<?= $product->harga ?>">
+            </div>
+            <div class="mb-3">
+                <label for="jumlah" class="form-label">Jumlah</label>
+                <input type="text" class="form-control" id="jumlah" name="jumlah" value="<?= $product->jumlah ?>">
+            </div>
+            <button type="submit" class="btn btn-primary">Simpan</button>
         </form>
-    <?php } ?>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 
 </html>

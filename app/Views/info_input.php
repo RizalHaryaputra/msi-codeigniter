@@ -3,33 +3,30 @@
 
 <head>
     <title>Sistem Informasi dengan CodeIgniter</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 
 <body>
-    <center>
-        <h1>Sistem Informasi dengan CodeIgniter</h1>
+    <div class="container mt-4">
+        <h1 class="mb-4">Sistem Informasi dengan CodeIgniter</h1>
         <h3>Tambah data baru</h3>
-    </center>
-    <form action="<?php echo base_url() . 'crud/tambah_aksi'; ?>" method="post">
-        <table style="margin:20px auto;">
-            <tr>
-                <td>produk</td>
-                <td><input type="text" name="produk"></td>
-            </tr>
-            <tr>
-                <td>harga</td>
-                <td><input type="text" name="harga"></td>
-            </tr>
-            <tr>
-                <td>jumlah</td>
-                <td><input type="text" name="jumlah"></td>
-            </tr>
-            <tr>
-                <td></td>
-                <td><input type="submit" value="Tambah"></td>
-            </tr>
-        </table>
-    </form>
+        <form action="<?= base_url('crud/tambah_aksi') ?>" method="post">
+            <div class="mb-3">
+                <label for="produk" class="form-label">Produk</label>
+                <input type="text" class="form-control" id="produk" name="produk">
+            </div>
+            <div class="mb-3">
+                <label for="harga" class="form-label">Harga</label>
+                <input type="text" class="form-control" id="harga" name="harga">
+            </div>
+            <div class="mb-3">
+                <label for="jumlah" class="form-label">Jumlah</label>
+                <input type="text" class="form-control" id="jumlah" name="jumlah">
+            </div>
+            <button type="submit" class="btn btn-success">Tambah</button>
+        </form>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 
 </html>
